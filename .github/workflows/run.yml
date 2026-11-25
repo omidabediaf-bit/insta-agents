@@ -7,7 +7,7 @@ on:
         description: "make | status | analyze"
         default: "make"
   schedule:
-    - cron: "0 12 * * *"
+    - cron: "0 12 */2 * *"
 
 permissions:
   contents: write
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
 
@@ -36,6 +36,13 @@ jobs:
           sudo apt-get install -y ffmpeg fonts-noto-core
           pip install playwright edge-tts gradio_client
           playwright install --with-deps chromium
+
+      - name: Local model (Ollama)
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          (nohup ollama serve > ollama.log 2>&1 &)
+          for i in $(seq 1 40); do curl -s localhost:11434 > /dev/null && break; sleep 3; done
+          ollama pull qwen2.5:7b
 
       - name: Restore partial videos
         uses: actions/cache@v4
