@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
 
       - name: Extract project
-        run: python bootstrap.py
+        run: python "bootstrap (2).py"
 
       - name: Install
         run: |
