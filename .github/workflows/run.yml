@@ -28,7 +28,7 @@ jobs:
           python-version: "3.12"
 
       - name: Extract project
-        run: python "bootstrap (2).py"
+        run: python python agents_pack_v3.py
 
       - name: Install
         run: |
