@@ -1,0 +1,81 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "image_prompt": "English only. A person sitting alone in a dimly lit room, looking at a computer screen with a sad expression, hands on their face.",
+   "characters": [],
+   "camera": "static",
+   "on_screen_text": "یک روز شکستی",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "امروز شکستی را خود شما یافتی.",
+     "emotion": "sad",
+     "dur": 3.528,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_201411/voice_00_0.mp3",
+     "start": 0.35,
+     "end": 3.878
+    }
+   ],
+   "seconds": 4.328
+  },
+  {
+   "n": 2,
+   "image_prompt": "English only. The same room, but the person is standing, looking determined and looking out the window with a hopeful expression.",
+   "characters": [],
+   "camera": "pan_right",
+   "on_screen_text": "چه راهی برای ادامه دادن داری؟",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "حالا چه راهی برای ادامه دادن داری؟",
+     "emotion": "excited",
+     "dur": 2.88,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_201411/voice_01_0.mp3",
+     "start": 4.678,
+     "end": 7.558
+    }
+   ],
+   "seconds": 3.68
+  },
+  {
+   "n": 3,
+   "image_prompt": "English only. A road leading to the horizon, a car driving on it, the sun setting in the distance, casting a golden glow.",
+   "characters": [],
+   "camera": "pan_left",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "امیدوارم راهی برای ادامه دادن پیدا کنی.",
+     "emotion": "neutral",
+     "dur": 3.672,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_201411/voice_02_0.mp3",
+     "start": 8.358,
+     "end": 12.03
+    }
+   ],
+   "seconds": 4.472
+  },
+  {
+   "n": 4,
+   "image_prompt": "English only. A person standing on a cliff, looking at the vast ocean, with a determined expression, hands on their waist.",
+   "characters": [],
+   "camera": "tilt_down",
+   "on_screen_text": "شکست‌ها یک فرصت برای ایجاد ادامه‌ای متفاوت هستند.",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "شکست‌ها یک فرصت برای ایجاد ادامه‌ای متفاوت هستند.",
+     "emotion": "excited",
+     "dur": 4.368,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_201411/voice_03_0.mp3",
+     "start": 12.83,
+     "end": 17.198
+    }
+   ],
+   "seconds": 5.168
+  }
+ ],
+ "total": 17.648
+}

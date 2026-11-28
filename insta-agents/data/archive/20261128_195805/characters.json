@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cat",
+    "name": "میلاد",
+    "body": "cat",
+    "color": "#f59e42",
+    "accent": "#fff3e0",
+    "accessory": "hat",
+    "voice": "male",
+    "appearance": "میلاد یک سگ کرتونی با سایه آبی و چاه‌های سبز است. او همیشه دارای یک گلیتچ بر کنیست."
+  },
+  {
+    "id": "bear",
+    "name": "نیلوفر",
+    "body": "bear",
+    "color": "#b3cde3",
+    "accent": "#92c4b3",
+    "accessory": "glasses",
+    "voice": "female",
+    "appearance": "نیلوفر یک نیل‌پوست کرتونی است که همیشه با یک چهره شاد و دلگرمی در دست است."
+  },
+  {
+    "id": "blob",
+    "name": "رضا",
+    "body": "blob",
+    "color": "#a8a8a8",
+    "accent": "#b3b3b3",
+    "accessory": "none",
+    "voice": "male",
+    "appearance": "رضا یک شکل بی‌پادیکتی کرتونی است که همیشه با یک لبخند بزرگ و دلچشی از کامیونهای خود استفاده می‌کند."
+  }
+]

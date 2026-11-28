@@ -77,5 +77,21 @@
       "enable_safety_checker": true
     },
     "enabled": true
+  },
+  "black-forest-labs/FLUX.1-schnell|img|": {
+    "name": "FLUX.1-schnell",
+    "kind": "space",
+    "space": "black-forest-labs/FLUX.1-schnell",
+    "api_name": "/infer",
+    "mode": "img",
+    "params": {
+      "prompt": "{prompt}",
+      "seed": "{seed}",
+      "randomize_seed": true,
+      "width": "{img_w}",
+      "height": "{img_h}",
+      "num_inference_steps": 4
+    },
+    "enabled": true
   }
 }
