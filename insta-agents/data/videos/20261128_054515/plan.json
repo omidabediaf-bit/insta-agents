@@ -1,0 +1,91 @@
+{
+  "script": {
+    "title": "موفقیت‌های کوچک - ایفای وظیفه",
+    "total_seconds": 15,
+    "beats": [
+      {
+        "n": 1,
+        "seconds": 3,
+        "action": "میلاد و نیلوفر می‌روند به کالایی برای ایفای وظیفه",
+        "dialogue": []
+      },
+      {
+        "n": 2,
+        "seconds": 2,
+        "action": "میلاد گلیتچ خود را می‌بیند و نیلوفر با چهره‌شاد و دلگرمی در دست است",
+        "dialogue": [
+          {
+            "character": "میلاد",
+            "text": "من همیشه یک گلیتچ بر کنی دارم!"
+          },
+          {
+            "character": "نیلوفر",
+            "text": "خوب، من همیشه با یک چهره شاد و دلگرمی در دست است."
+          }
+        ]
+      }
+    ],
+    "hook": "میلاد گلیتچ خود را می‌بیند و به نیلوفر می‌گوید: 'من همیشه یک گلیتچ بر کنی دارم!'",
+    "punchline": "نیلوفر می‌گوید: 'خوب، من همیشه با یک چهره شاد و دلگرمی در دست است.'",
+    "loop_ending": "پایانی که ببیننده را به دیدن دوباره وادار کند"
+  },
+  "board": {
+    "shots": [
+      {
+        "n": 1,
+        "seconds": 3.0,
+        "prompt": "Cartoonish style. Milad is a cat with a blue body and green eyes, wearing a hat. Nilofar is a bear with a light blue body and green accent, wearing glasses. Reza is a blob with a gray body and a big, smiling mouth. They are walking towards a store for their duty.",
+        "characters": [
+          "cat",
+          "bear"
+        ],
+        "on_screen_text": null
+      },
+      {
+        "n": 2,
+        "seconds": 2.0,
+        "prompt": "Cartoonish style. Milad is a cat with a blue body and green eyes, wearing a hat. Milad has a bungled look, and Nilofar is happily smiling with something in her hand. Milad says, 'I always have a bungled look on me!'",
+        "characters": [
+          "cat",
+          "bear"
+        ],
+        "on_screen_text": null
+      }
+    ]
+  },
+  "sound": {
+    "voice_lines": [
+      {
+        "character": "میلاد",
+        "text": "من همیشه یک گلیتچ بر کنی دارم!",
+        "start": 0.0,
+        "style": "حالت صدا توهین آمیز"
+      },
+      {
+        "character": "نیلوفر",
+        "text": "خوب، من همیشه با یک چهره شاد و دلگرمی در دست است.",
+        "start": 2.5,
+        "style": "حالت صدا مهربان"
+      }
+    ],
+    "music_mood": "خنده و خلیج",
+    "sfx": [
+      {
+        "at": 0.0,
+        "name": "گلیتچ بر کنی"
+      }
+    ],
+    "subtitles": [
+      {
+        "start": 0.0,
+        "end": 2.5,
+        "text": "میلاد: من همیشه یک گلیتچ بر کنی دارم!"
+      },
+      {
+        "start": 2.5,
+        "end": 5.0,
+        "text": "نیلوفر: خوب، من همیشه با یک چهره شاد و دلگرمی در دست است."
+      }
+    ]
+  }
+}

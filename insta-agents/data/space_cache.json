@@ -1,0 +1,81 @@
+{
+  "black-forest-labs/FLUX.2-klein-9B|img|": {
+    "name": "FLUX.2-klein-9B",
+    "kind": "space",
+    "space": "black-forest-labs/FLUX.2-klein-9B",
+    "api_name": "/generate",
+    "mode": "img",
+    "params": {
+      "prompt": "{prompt}",
+      "input_images": [],
+      "mode_choice": "Distilled (4 steps)",
+      "seed": "{seed}",
+      "randomize_seed": true,
+      "width": 1024,
+      "height": 1024,
+      "num_inference_steps": 4,
+      "guidance_scale": 1.0,
+      "prompt_upsampling": "{prompt}"
+    },
+    "enabled": true
+  },
+  "FrameAI4687/Omni-Video-Factory|t2v|": {
+    "name": "Omni-Video-Factory",
+    "kind": "space",
+    "space": "FrameAI4687/Omni-Video-Factory",
+    "api_name": "/_generate_i2v_scenes",
+    "mode": "t2v",
+    "params": {
+      "base_prompt": "{prompt}",
+      "scene_count": 1,
+      "seconds_per_scene": "{seconds}"
+    },
+    "enabled": true
+  },
+  "zerogpu-aoti/wan2-2-fp8da-aoti-faster|i2v|": {
+    "name": "wan2-2-fp8da-aoti-faster",
+    "kind": "space",
+    "space": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+    "api_name": "/generate_video",
+    "mode": "i2v",
+    "params": {
+      "input_image": "{image}",
+      "prompt": "{prompt}",
+      "steps": 6,
+      "negative_prompt": "色调艳丽, 过曝, 静态, 细节模糊不清, 字幕, 风格, 作品, 画作, 画面, 静止, 整体发灰, 最差质量, 低质量, JPEG压缩残留, 丑陋的, 残缺的, 多余的手指, 画得不好的手部, 画得不好的脸部, 畸形的, 毁容的, 形态畸形的肢体, 手指融合, 静止不动的画面, 杂乱的背景, 三条腿, 背景人很多, 倒着走",
+      "duration_seconds": "{seconds}",
+      "guidance_scale": 1,
+      "guidance_scale_2": 1,
+      "seed": "{seed}",
+      "randomize_seed": true
+    },
+    "enabled": true
+  },
+  "r3gm/wan2-2-fp8da-aoti-preview|i2v|": {
+    "name": "wan2-2-fp8da-aoti-preview",
+    "kind": "space",
+    "space": "r3gm/wan2-2-fp8da-aoti-preview",
+    "api_name": "/generate_video",
+    "mode": "i2v",
+    "params": {
+      "input_image": "{image}",
+      "last_image": "{image}",
+      "prompt": "{prompt}",
+      "steps": 6,
+      "negative_prompt": "色调艳丽, 过曝, 静态, 细节模糊不清, 字幕, 风格, 作品, 画作, 画面, 静止, 整体发灰, 最差质量, 低质量, JPEG压缩残留, 丑陋的, 残缺的, 多余的手指, 画得不好的手部, 画得不好的脸部, 畸形的, 毁容的, 形态畸形的肢体, 手指融合, 静止不动的画面, 杂乱的背景, 三条腿, 背景人很多, 倒着走",
+      "duration_seconds": "{seconds}",
+      "guidance_scale": 1,
+      "guidance_scale_2": 1,
+      "seed": "{seed}",
+      "randomize_seed": true,
+      "quality": 6,
+      "scheduler": "UniPCMultistep",
+      "flow_shift": 3.0,
+      "frame_multiplier": 16,
+      "video_component": true,
+      "safe_mode": true,
+      "enable_safety_checker": true
+    },
+    "enabled": true
+  }
+}
