@@ -28,7 +28,9 @@ jobs:
           python-version: "3.12"
 
       - name: Extract project
-        run: python python agents_pack_v3.py
+        run: |
+          ls
+          python agents_pack_v3.py
 
       - name: Install
         run: |
@@ -88,3 +90,4 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add -A -- 'insta-agents/data/*.json' insta-agents/character_bible.md insta-agents/assets/characters 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "state" && git pull --rebase && git push)
+          
