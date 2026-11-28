@@ -1,0 +1,157 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a young woman with a notebook, writing in a park under the golden hour lighting, with the sun setting in the background, mood: hopeful, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+   "characters": [],
+   "camera": "static",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+     "emotion": "excited",
+     "dur": 4.488,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_212701/voice_00_0.mp3",
+     "start": 0.35,
+     "end": 4.838
+    }
+   ],
+   "seconds": 5.288
+  },
+  {
+   "n": 2,
+   "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person at a desk with a coffee mug, looking at a stack of books and papers, mood: focused, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+   "characters": [],
+   "camera": "pan_right",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+     "emotion": "neutral",
+     "dur": 5.04,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_212701/voice_01_0.mp3",
+     "start": 5.638,
+     "end": 10.678
+    }
+   ],
+   "seconds": 5.84
+  },
+  {
+   "n": 3,
+   "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person at a running track, jogging, with the sun setting in the background, mood: determined, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+   "characters": [],
+   "camera": "pan_left",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+     "emotion": "neutral",
+     "dur": 5.04,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_212701/voice_02_0.mp3",
+     "start": 11.478,
+     "end": 16.518
+    }
+   ],
+   "seconds": 5.84
+  },
+  {
+   "n": 4,
+   "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person standing in front of a window, looking outside with a smile, mood: content, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+   "characters": [],
+   "camera": "tilt_up",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+     "emotion": "neutral",
+     "dur": 5.04,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_212701/voice_03_0.mp3",
+     "start": 17.318,
+     "end": 22.358
+    }
+   ],
+   "seconds": 5.84
+  },
+  {
+   "n": 5,
+   "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person holding a book, looking at the camera with a determined expression, mood: inspired, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+   "characters": [],
+   "camera": "tilt_down",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+     "emotion": "neutral",
+     "dur": 5.04,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_212701/voice_04_0.mp3",
+     "start": 23.158,
+     "end": 28.198
+    }
+   ],
+   "seconds": 5.84
+  },
+  {
+   "n": 6,
+   "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person holding a notebook, looking at the camera with a determined expression, mood: inspired, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+   "characters": [],
+   "camera": "pan_right",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+     "emotion": "neutral",
+     "dur": 5.04,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_212701/voice_05_0.mp3",
+     "start": 28.998,
+     "end": 34.038
+    }
+   ],
+   "seconds": 5.84
+  },
+  {
+   "n": 7,
+   "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person at a desk, looking at a computer screen, mood: focused, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+   "characters": [],
+   "camera": "tilt_down",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+     "emotion": "neutral",
+     "dur": 5.04,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_212701/voice_06_0.mp3",
+     "start": 34.838,
+     "end": 39.878
+    }
+   ],
+   "seconds": 5.84
+  },
+  {
+   "n": 8,
+   "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person at a running track, jogging, with the sun setting in the background, mood: determined, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+   "characters": [],
+   "camera": "pan_left",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "هر دفعه که در رشد خود پیش‌رویی کنی، شما می‌توانید یک کمیت اضافی انگیزه دریافت کنید.",
+     "emotion": "excited",
+     "dur": 6.096,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261128_212701/voice_07_0.mp3",
+     "start": 40.678,
+     "end": 46.774
+    }
+   ],
+   "seconds": 6.896
+  }
+ ],
+ "total": 47.224
+}

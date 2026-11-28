@@ -1,0 +1,121 @@
+{
+  "comic": {
+    "title": "رویایی رشد",
+    "hook": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+    "punchline": "هر دفعه که در رشد خود پیش‌رویی کنی، شما می‌توانید یک کمیت اضافی انگیزه دریافت کنید.",
+    "scenes": [
+      {
+        "n": 1,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a young woman with a notebook, writing in a park under the golden hour lighting, with the sun setting in the background, mood: hopeful, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+        "characters": [],
+        "camera": "static",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+            "emotion": "excited"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person at a desk with a coffee mug, looking at a stack of books and papers, mood: focused, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+        "characters": [],
+        "camera": "pan_right",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+            "emotion": "neutral"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person at a running track, jogging, with the sun setting in the background, mood: determined, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+        "characters": [],
+        "camera": "pan_left",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+            "emotion": "neutral"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person standing in front of a window, looking outside with a smile, mood: content, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+        "characters": [],
+        "camera": "tilt_up",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+            "emotion": "neutral"
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person holding a book, looking at the camera with a determined expression, mood: inspired, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+        "characters": [],
+        "camera": "tilt_down",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+            "emotion": "neutral"
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person holding a notebook, looking at the camera with a determined expression, mood: inspired, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+        "characters": [],
+        "camera": "pan_right",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+            "emotion": "neutral"
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person at a desk, looking at a computer screen, mood: focused, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+        "characters": [],
+        "camera": "tilt_down",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "رویایی رشد خود را با یک کمیت اضافی ایجاد کن، و بهتر شو.",
+            "emotion": "neutral"
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a person at a running track, jogging, with the sun setting in the background, mood: determined, visual_style: moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition.",
+        "characters": [],
+        "camera": "pan_left",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "هر دفعه که در رشد خود پیش‌رویی کنی، شما می‌توانید یک کمیت اضافی انگیزه دریافت کنید.",
+            "emotion": "excited"
+          }
+        ]
+      }
+    ]
+  }
+}
