@@ -1,4 +1,4 @@
-name: make-video
+name: comic-video
 
 on:
   workflow_dispatch:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: agents
+  group: agents-comic
   cancel-in-progress: false
 
 jobs:
@@ -30,7 +30,7 @@ jobs:
       - name: Extract project
         run: |
           ls
-          python agents_pack_v3.py
+          python "$(ls agents_pack_v*.py | sort -V | tail -1)"
 
       - name: Install
         run: |
@@ -50,13 +50,14 @@ jobs:
         uses: actions/cache@v4
         with:
           path: insta-agents/data/videos
-          key: videos-${{ github.run_id }}
-          restore-keys: videos-
+          key: comic-videos-${{ github.run_id }}
+          restore-keys: comic-videos-
 
       - name: Real mode
         working-directory: insta-agents
         run: |
           sed -i 's/dry_run = true/dry_run = false/' config.toml
+          sed -i 's/^animator = "comic"/animator = "comic"/' config.toml
           python - <<'PY'
           import pathlib
           p = pathlib.Path("config.toml")
@@ -77,7 +78,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: videos-${{ github.run_number }}
+          name: comic-${{ github.run_number }}
           path: |
             insta-agents/data/videos/*/final.mp4
             insta-agents/data/log.txt
@@ -90,4 +91,3 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add -A -- 'insta-agents/data/*.json' insta-agents/character_bible.md insta-agents/assets/characters 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "state" && git pull --rebase && git push)
-          
