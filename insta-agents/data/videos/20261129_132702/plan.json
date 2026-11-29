@@ -1,0 +1,79 @@
+{
+  "comic": {
+    "title": "نگه‌داری",
+    "hook": "چرا کشاورزها هر گیاه را می‌نگهند؟",
+    "punchline": "چون هر گیاهی که نگه می‌داری، در آینده یک سیب بزرگ‌تری می‌آید.",
+    "scenes": [
+      {
+        "n": 1,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a farmer carefully watering a small seedling in a fertile field under a golden hour light. The composition is vertical, rich colors dominate, and the lighting adds a moody, warm tone.",
+        "characters": [],
+        "camera": "static",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "این یک کشاورز است که هر گیاهی را با دقت نگه می‌دارد.",
+            "emotion": "neutral"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: the same field in autumn, with ripened apples hanging from the trees. The composition is vertical, rich colors dominate, and the lighting adds a moody, warm tone.",
+        "characters": [],
+        "camera": "pan_right",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "او در این مسیر پیش می‌رود، سال‌ها را منتظر می‌شود.",
+            "emotion": "neutral"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a farmer holding a plump, juicy apple, gazing at the horizon. The composition is vertical, rich colors dominate, and the lighting adds a moody, warm tone.",
+        "characters": [],
+        "camera": "tilt_up",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "اگر فکر کرد که هر گیاهی را نگه می‌داشت، این سیبی را به دست می‌آورد.",
+            "emotion": "excited"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: a farmer watering several seedlings, his hands dirty and calloused. The composition is vertical, rich colors dominate, and the lighting adds a moody, warm tone.",
+        "characters": [],
+        "camera": "zoom_in",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "در نهایت، هرگز نمی‌تواند بدون نگه داشتن، سیبی بزرگ‌تر را به دست آورد.",
+            "emotion": "sad"
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "image_prompt": "English only. One cinematic image that visualizes this moment, concrete and symbolic: the same farmer, now old and wise, sitting on a bench, holding the apple, looking at the horizon with a sense of accomplishment. The composition is vertical, rich colors dominate, and the lighting adds a moody, warm tone.",
+        "characters": [],
+        "camera": "pan_left",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "بودن نیاز به نگه‌داری.",
+            "emotion": "whisper"
+          }
+        ]
+      }
+    ]
+  }
+}

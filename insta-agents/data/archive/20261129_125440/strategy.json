@@ -1,0 +1,43 @@
+{
+  "page_name": "پیشبرد",
+  "handle_suggestions": [
+    "@bayanmotivational",
+    "@motivational_insights",
+    "@inspiration_daily"
+  ],
+  "bio": "اینستاگرام پیشبرد: ریلز کوتاه، انگیزه و رشد فردی، روزانه آماده شوید!",
+  "audience": "افراد تلاش‌کننده، پرسنل گروه‌های تشویقی، معلمان، متخصصان رشد فردی",
+  "positioning": "پیشبرد تمرکز خود را بر ارائه ریلز کوتاه، ساده و قدرتمند که برای سریع تر شدن مسیر رشد فردی مناسب است.",
+  "content_pillars": [
+    "انضباط و شکست، پول و ذهنیت، آرامش، هدف‌گذاری"
+  ],
+  "series": [
+    {
+      "name": "شکست و ادامه دادن",
+      "format": "رویا صوتی و تصاویر سینمایی",
+      "frequency": "۳ ریلز هر هفته"
+    },
+    {
+      "name": "پول و ذهنیت",
+      "format": "رویا صوتی و تصاویر سینمایی",
+      "frequency": "۱ ریلز هر هفته"
+    },
+    {
+      "name": "آرامش و هدف‌گذاری",
+      "format": "رویا صوتی و تصاویر سینمایی",
+      "frequency": "۱ ریلز هر هفته"
+    }
+  ],
+  "characters": [],
+  "visual_style": "English: one line, the fixed look of ALL images, e.g. cinematic, moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition",
+  "characters_bible_markdown": "لحن پیشبرد، نوع روایت گرم و صمیمی، تکیه‌کلام‌ها، چه چیزی هرگز گفته نشود",
+  "tone_rules": [
+    "استفاده از جملات کوتاه و قابل‌شنیدن",
+    "در اینستاگرام احساسات را باز نگه دارید",
+    "فکر به چیزهایی که افراد نیاز دارند تا بهتر شوند"
+  ],
+  "do_not": [
+    "یادآوری سیاست‌ها، مذهبی، ادعاهای پزشکی یا درآمد تضمینی",
+    "توهین یا نقد سایر گروه‌های رشد فردی"
+  ]
+}
