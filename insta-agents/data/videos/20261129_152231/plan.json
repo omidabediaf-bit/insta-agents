@@ -1,0 +1,65 @@
+{
+  "comic": {
+    "title": "اگر هیجان‌هایی می‌بودی، هیجان‌های دیگری بودی؟",
+    "hook": "همیشه هیجان‌های جدیدی برای احساس کردن درون خود وجود دارد.",
+    "punchline": "همیشه چیزی دیگری برای احساس کردن درون خود هست.",
+    "scenes": [
+      {
+        "n": 1,
+        "image_prompt": "A solitary figure standing on a cliff, looking at a vast ocean at sunset, golden hour lighting, cinematic, moody, painterly digital illustration, rich colors, vertical composition",
+        "characters": [],
+        "camera": "pan_left",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "همیشه هیجان‌های جدیدی برای احساس کردن درون خود وجود دارد.",
+            "emotion": "excited"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "image_prompt": "A young woman walking through a dense forest, golden hour lighting, cinematic, moody, painterly digital illustration, rich colors, vertical composition",
+        "characters": [],
+        "camera": "pan_right",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "اگر هیجان‌هایی می‌بودی، هیجان‌های دیگری بودی؟",
+            "emotion": "neutral"
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "image_prompt": "A man staring at a painting of a mountain landscape, golden hour lighting, cinematic, moody, painterly digital illustration, rich colors, vertical composition",
+        "characters": [],
+        "camera": "tilt_up",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "همیشه چیزی دیگری برای احساس کردن درون خود هست.",
+            "emotion": "excited"
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "image_prompt": "A close-up of a flower blooming in the morning light, golden hour lighting, cinematic, moody, painterly digital illustration, rich colors, vertical composition",
+        "characters": [],
+        "camera": "zoom_in",
+        "on_screen_text": "",
+        "lines": [
+          {
+            "character": "narrator",
+            "text": "همیشه هیجان‌های جدیدی برای احساس کردن درون خود وجود دارد.",
+            "emotion": "excited"
+          }
+        ]
+      }
+    ]
+  }
+}

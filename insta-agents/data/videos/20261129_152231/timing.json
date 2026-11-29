@@ -1,0 +1,81 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "image_prompt": "A solitary figure standing on a cliff, looking at a vast ocean at sunset, golden hour lighting, cinematic, moody, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "pan_left",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "همیشه هیجان‌های جدیدی برای احساس کردن درون خود وجود دارد.",
+     "emotion": "excited",
+     "dur": 4.608,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261129_152231/voice_00_0.mp3",
+     "start": 0.35,
+     "end": 4.958
+    }
+   ],
+   "seconds": 5.408
+  },
+  {
+   "n": 2,
+   "image_prompt": "A young woman walking through a dense forest, golden hour lighting, cinematic, moody, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "pan_right",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "اگر هیجان‌هایی می‌بودی، هیجان‌های دیگری بودی؟",
+     "emotion": "neutral",
+     "dur": 4.104,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261129_152231/voice_01_0.mp3",
+     "start": 5.758,
+     "end": 9.862
+    }
+   ],
+   "seconds": 4.904
+  },
+  {
+   "n": 3,
+   "image_prompt": "A man staring at a painting of a mountain landscape, golden hour lighting, cinematic, moody, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "tilt_up",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "همیشه چیزی دیگری برای احساس کردن درون خود هست.",
+     "emotion": "excited",
+     "dur": 3.792,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261129_152231/voice_02_0.mp3",
+     "start": 10.662,
+     "end": 14.454
+    }
+   ],
+   "seconds": 4.592
+  },
+  {
+   "n": 4,
+   "image_prompt": "A close-up of a flower blooming in the morning light, golden hour lighting, cinematic, moody, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "zoom_in",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "همیشه هیجان‌های جدیدی برای احساس کردن درون خود وجود دارد.",
+     "emotion": "excited",
+     "dur": 4.608,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261129_152231/voice_03_0.mp3",
+     "start": 15.254,
+     "end": 19.862
+    }
+   ],
+   "seconds": 5.408
+  }
+ ],
+ "total": 20.312
+}
