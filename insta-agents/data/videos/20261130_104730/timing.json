@@ -1,0 +1,119 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "image_prompt": "English: a solitary figure walking along a winding dirt path under a golden-hour sun, with distant hills and a setting sun in the background, visual_style: cinematic, moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "pan_left",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "مسافری که در زمانی چیزی را به دنیای کمتری می‌برد.",
+     "emotion": "neutral",
+     "dur": 4.464,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261130_104730/voice_00_0.mp3",
+     "start": 0.35,
+     "end": 4.814
+    }
+   ],
+   "seconds": 5.264
+  },
+  {
+   "n": 2,
+   "image_prompt": "English: the figure stops to tie shoelaces, bending down slightly, visual_style: cinematic, moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "tilt_down",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "در زمانی که این کار را انجام می‌دهد.",
+     "emotion": "neutral",
+     "dur": 3.192,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261130_104730/voice_01_0.mp3",
+     "start": 5.614,
+     "end": 8.806
+    }
+   ],
+   "seconds": 3.992
+  },
+  {
+   "n": 3,
+   "image_prompt": "English: the figure pauses to take a deep breath, the sun setting in the background, visual_style: cinematic, moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "tilt_up",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "در زمانی که به یاد می‌آورد.",
+     "emotion": "neutral",
+     "dur": 2.784,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261130_104730/voice_02_0.mp3",
+     "start": 9.606,
+     "end": 12.39
+    }
+   ],
+   "seconds": 3.584
+  },
+  {
+   "n": 4,
+   "image_prompt": "English: the figure arrives at a quaint village, a small house with a garden and a few people about, visual_style: cinematic, moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "static",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "در زمانی که از آنها یاد می‌گیرد.",
+     "emotion": "neutral",
+     "dur": 3.144,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261130_104730/voice_03_0.mp3",
+     "start": 13.19,
+     "end": 16.334
+    }
+   ],
+   "seconds": 3.944
+  },
+  {
+   "n": 5,
+   "image_prompt": "English: the figure shares a warm smile with a villager, visual_style: cinematic, moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "pan_right",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "در زمانی که با آنها آشنا می‌شود.",
+     "emotion": "neutral",
+     "dur": 3.264,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261130_104730/voice_04_0.mp3",
+     "start": 17.134,
+     "end": 20.398
+    }
+   ],
+   "seconds": 4.064
+  },
+  {
+   "n": 6,
+   "image_prompt": "English: the figure continues their journey, the setting sun casting a warm glow, visual_style: cinematic, moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition",
+   "characters": [],
+   "camera": "pan_left",
+   "on_screen_text": "",
+   "lines": [
+    {
+     "character": "narrator",
+     "text": "در زمانی که امید و آرامش را به دست می‌آورد.",
+     "emotion": "excited",
+     "dur": 3.456,
+     "file": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261130_104730/voice_05_0.mp3",
+     "start": 21.198,
+     "end": 24.654
+    }
+   ],
+   "seconds": 4.256
+  }
+ ],
+ "total": 25.104
+}
