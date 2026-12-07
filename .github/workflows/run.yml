@@ -74,8 +74,10 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_ACCOUNT_ID: ${{ secrets.ZERNIO_ACCOUNT_ID }}
         run: |
-          if [ -n "$IG_ACCESS_TOKEN" ] && [ -n "$IG_USER_ID" ]; then
+          if [ -n "$ZERNIO_API_KEY" ] || { [ -n "$IG_ACCESS_TOKEN" ] && [ -n "$IG_USER_ID" ]; }; then
             sed -i 's/^auto_publish = false/auto_publish = true/' config.toml
             echo "انتشار خودکار در اینستاگرام فعال است"
           fi
@@ -87,7 +89,7 @@ jobs:
         with:
           name: comic-${{ github.run_number }}
           path: |
-            insta-agents/out/*.mp4
+            insta-agents/out/*
             insta-agents/data/log.txt
           if-no-files-found: ignore
 
@@ -98,4 +100,3 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add -A -- 'insta-agents/data/*.json' insta-agents/character_bible.md insta-agents/assets/characters 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "state" && git pull --rebase && git push)
-          
