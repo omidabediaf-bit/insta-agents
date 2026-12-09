@@ -83,6 +83,11 @@ jobs:
           fi
           python -u run.py $CMD
 
+      - name: Publish report
+        if: always()
+        working-directory: insta-agents
+        run: grep -E "انتشار|منتشر|Zernio|اینستاگرام" data/log.txt | tail -n 20 || echo "no publish lines"
+
       - name: Upload videos
         if: always()
         uses: actions/upload-artifact@v4
