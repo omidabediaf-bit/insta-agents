@@ -103,6 +103,10 @@ jobs:
         run: |
           git config user.name "agents-bot"
           git config user.email "bot@users.noreply.github.com"
+          NEW=$(ls agents_pack_v*.py | sort -V | tail -1)
+          for f in agents_pack_v*.py; do
+            if [ "$f" != "$NEW" ]; then git rm -q -- "$f"; fi
+          done
           git add -A -- 'insta-agents/data/*.json' insta-agents/character_bible.md insta-agents/assets/characters 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "state" && git pull --rebase && git push)
           
