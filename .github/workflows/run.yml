@@ -7,7 +7,7 @@ on:
         description: "make | status | analyze"
         default: "make"
   schedule:
-    - cron: "0 12 */2 * *"
+    - cron: "0 6 * * *"
 
 permissions:
   contents: write
@@ -108,5 +108,5 @@ jobs:
             if [ "$f" != "$NEW" ]; then git rm -q -- "$f"; fi
           done
           git add -A -- 'insta-agents/data/*.json' insta-agents/character_bible.md insta-agents/assets/characters 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "state" && git pull --rebase && git push)
+          git diff --cached --quiet || (git commit -m "state" && git pull --rebase --autostash && git push)
           
