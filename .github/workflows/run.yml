@@ -91,7 +91,9 @@ jobs:
       - name: Upload videos
         if: always()
         uses: actions/upload-artifact@v4
+        continue-on-error: true
         with:
+          retention-days: 1
           name: comic-${{ github.run_number }}
           path: |
             insta-agents/out/*
