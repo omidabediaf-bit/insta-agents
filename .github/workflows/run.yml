@@ -46,13 +46,6 @@ jobs:
           for i in $(seq 1 40); do curl -s localhost:11434 > /dev/null && break; sleep 3; done
           ollama pull qwen2.5:7b
 
-      - name: Restore partial videos
-        uses: actions/cache@v4
-        with:
-          path: insta-agents/data/videos
-          key: comic-videos-${{ github.run_id }}
-          restore-keys: comic-videos-
-
       - name: Real mode
         working-directory: insta-agents
         run: |
