@@ -1,4 +1,4 @@
-name: comic-video
+name: RISE AGAIN v40
 
 on:
   workflow_dispatch:
@@ -7,7 +7,7 @@ on:
         description: "make | status | analyze"
         default: "make"
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "0 17 * * *"  # 17:00 UTC (18:00 Germany winter / 19:00 summer); initial test slot
 
 permissions:
   contents: write
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
@@ -88,8 +88,8 @@ jobs:
         uses: actions/upload-artifact@v4
         continue-on-error: true
         with:
-          retention-days: 1
-          name: comic-${{ github.run_number }}
+          retention-days: 7
+          name: rise-again-v40-${{ github.run_number }}
           path: |
             insta-agents/out/*
             insta-agents/data/log.txt
