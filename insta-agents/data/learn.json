@@ -1,0 +1,21 @@
+{
+  "activity": {
+    "cine": 3.01
+  },
+  "music_style": {
+    "epic": 3.01
+  },
+  "ending": {
+    "triumph": 3.01
+  },
+  "opening_type": {
+    "statement": 3.01
+  },
+  "caption_variant": {
+    "B": 3.01
+  },
+  "hours": {
+    "23": 3.01
+  },
+  "n": 1
+}

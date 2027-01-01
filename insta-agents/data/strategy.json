@@ -1,60 +1,62 @@
 {
-  "page_name": "روح هنر",
+  "page_name": "RISE AGAIN",
   "handle_suggestions": [
-    "روحهنر",
-    "روح_هنر",
-    "روحنر",
-    "رو_هنر"
+    "Follow RISE AGAIN for inspiring stories of resilience and growth",
+    "Join Arin's journey of discipline and personal development",
+    "Get motivated by RISE AGAIN's cinematic stories",
+    "Support RISE AGAIN for unique and uplifting content"
   ],
-  "bio": "روح را به هنر تبدیل کنیم؛ انگیزه، تبدیل شدن و یادگیری روز اینستاگرام را با ریلز کوتاه و تصاویر سینمایی در فارسی ادامه دهیم.",
-  "audience": "افراد می‌خواهند به خود و زندگی خود یک هدف داده شده ایجاد کنند و از مهارت‌های روانشناختی برای رشد فردی استفاده کنند.",
-  "positioning": "روح هنر با استراتژی‌های پیشگام در ایجاد انگیزه و رشد فردی، تفاوت دارد.",
+  "bio": "Empower yourself with RISE AGAIN's motivational stories. Follow us for daily inspiration. #RISEAGAIN #Motivation",
+  "audience": "A 24-year-old man with slightly messy black hair, dark brown eyes, and a naturally athletic build. Struggles with staying disciplined and often feels overwhelmed by responsibilities.",
+  "audience_pain": "Feeling stuck, unfulfilled, or unable to overcome obstacles in life",
+  "positioning": "RISE AGAIN offers heartfelt, cinematic stories of resilience and growth, empowering viewers to face their challenges.",
   "content_pillars": [
-    "انضباط و شکست و ادامه دادن",
-    "پول و ذهنیت",
-    "آرامش و تفریح",
-    "ارتباط و خاطره"
+    "Journeys of resilience and growth",
+    "Overcoming obstacles and challenges",
+    "Developing discipline and personal responsibility",
+    "Finding motivation and purpose"
   ],
   "series": [
     {
-      "name": "اندیشه روز",
-      "format": "ریلز کوتاه با روایت صوتی فارسی و تصاویر سینمایی",
-      "frequency": "هفته‌های یک و سه"
-    },
-    {
-      "name": "سایه زنده",
-      "format": "ریلز کوتاه با روایت صوتی فارسی و تصاویر سینمایی",
-      "frequency": "هفته‌های دو و چهار"
-    },
-    {
-      "name": "یادگیری گام‌به‌گام",
-      "format": "ریلز کوتاه با روایت صوتی فارسی و تصاویر سینمایی",
-      "frequency": "هفته‌های شنبه"
-    },
-    {
-      "name": "خاطره سه‌شنبه",
-      "format": "ریلز کوتاه با روایت صوتی فارسی و تصاویر سینمایی",
-      "frequency": "سه‌شنبه"
-    },
-    {
-      "name": "روشنویس امروز",
-      "format": "ریلز کوتاه با روایت صوتی فارسی و تصاویر سینمایی",
-      "frequency": "چهارشنبه"
+      "name": "The Journey of Arin",
+      "fmt": "journey",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "promise": "Join Arin on his path to personal growth and self-discovery"
     }
   ],
+  "brand_kit": {
+    "palette": "near-black, deep purple, muted violet, warm gold",
+    "lead_character": "Arin, a 24-year-old man with slightly messy black hair, dark brown eyes, black hoodie with subtle deep-purple details, black cargo trousers, black boots, naturally athletic build",
+    "signature_light": "low golden-hour backlight with a gentle haze",
+    "signature_sound": "emotive orchestral music with a touch of melancholy and hope"
+  },
+  "hook_formulas": [
+    "number + challenge",
+    "emotional question",
+    "dual path",
+    "overcoming struggle",
+    "perseverance through adversity"
+  ],
   "characters": [],
-  "visual_style": "English: one line, the fixed look of ALL images, e.g. cinematic, moody golden-hour lighting, painterly digital illustration, rich colors, vertical composition",
-  "characters_bible_markdown": "لحن پیج گرم، صمیمی و خودمانی؛ جملات کوتاه و قابل‌شنیدن؛ نه شعاری و نه کلیشه‌ای.",
+  "visual_style": "cinematic 2D anime-inspired illustration, cel-shaded, emotionally grounded, detailed environments",
+  "characters_bible_markdown": "The story of Arin, a young man with a journey of self-discovery, resilience, and growth. His path is filled with challenges, moments of doubt, and triumphs. Arin's growth is both internal and external, reflecting the viewer's own journey.",
   "tone_rules": [
-    "استفاده از لبخند و شکه‌های طبیعی",
-    "پیام‌های مثبت و امیدبخش",
-    "جنبه‌های مثبت زندگی را می‌چهارم",
-    "از رمزیت و اطلاعات شخصی دور بگریم"
+    "Use a warm, grounded tone",
+    "Keep narration concise and impactful",
+    "Focus on emotional depth and relatability",
+    "Avoid clichés and generalizations"
   ],
   "do_not": [
-    "فیلمنامه‌ای یا چندرسانه‌ای",
-    "سرمایه‌گذاری در محتوایی که می‌تواند توهین کند",
-    "سیاست‌گذاری یا ادعا پزشکی",
-    "تضمین درآمد یا موفقیت خودی"
+    "Avoid red elements or stick figures",
+    "Do not use alternate costumes for Arin",
+    "Do not deviate from the specified visual style"
   ]
 }

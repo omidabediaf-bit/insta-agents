@@ -1,1 +1,1 @@
-لحن پیج گرم، صمیمی و خودمانی؛ جملات کوتاه و قابل‌شنیدن؛ نه شعاری و نه کلیشه‌ای.
+The story of Arin, a young man with a journey of self-discovery, resilience, and growth. His path is filled with challenges, moments of doubt, and triumphs. Arin's growth is both internal and external, reflecting the viewer's own journey.

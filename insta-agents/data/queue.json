@@ -6,7 +6,8 @@
     "final": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261129_100053/final.mp4",
     "caption": "رویا: چه کاری باید از امروز آغاز کنی؟\n\nرویا: از آن جایی شروع کن، که می‌توانی آن را کمک کنی.\n\n#رویا #افزایشکاری #امروزروانشونرود\n\n#رویا #افزایشکاری #امروزروانشونرود #شروعیککار #پیشبرد",
     "post_at": "2026-11-29T19:30",
-    "published": false
+    "published": true,
+    "skipped": true
   },
   {
     "video": "20261129_132702",
@@ -15,7 +16,8 @@
     "final": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261129_132702/final.mp4",
     "caption": "چرا کشاورزها هر گیاه را می‌نگهند؟ چون هر گیاهی که نگه می‌دارند، در آینده یک سیب بزرگ‌تری می‌آید! 🌱✨\n\nرویایی نشین انضباط شکست و ادامه دادن پول و ذهنیت آرامش رخ دادن #رویایینشین #انضباط #شکستوادامهدادن #پولوذهنیت #آرامش",
     "post_at": "2026-11-30T19:30",
-    "published": false
+    "published": true,
+    "skipped": true
   },
   {
     "video": "20261129_152231",
@@ -24,7 +26,8 @@
     "final": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261129_152231/final.mp4",
     "caption": "اگر هیجان‌هایی می‌بودی، هیجان‌های دیگری بودی؟ همیشه هیجان‌های جدیدی برای احساس کردن درون خود وجود دارد. #شعلهرشد #رویدادهایجدید #روحانیت\n\n#شعلهرشد #رویدادهایجدید #روحانیت #روندگی #رفهاروانی",
     "post_at": "2026-12-01T19:30",
-    "published": false
+    "published": true,
+    "skipped": true
   },
   {
     "video": "20261130_104730",
@@ -33,6 +36,39 @@
     "final": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20261130_104730/final.mp4",
     "caption": "این جاده زمانی چطور نشان می‌دهد که تلاش برای اهدافی بزرگ می‌تواند آنچه را که می‌خواهیم در میان همسایگانمی‌گذارد. \n\nچیزی که در زمانش به دست آورد: امید و آرامش. \n\n#مسافرزمان #روحهنر #روح_هنر #روحنر #رو_هنر\n\nمسافرزمان روحهنر روح_هنر روحنر رو_هنر",
     "post_at": "2026-12-03T19:30",
-    "published": false
+    "published": true,
+    "skipped": true
+  },
+  {
+    "video": "20270101_233406",
+    "title": "Persistence in the Face",
+    "series": "The Journey of Arin",
+    "final": "/home/runner/work/insta-agents/insta-agents/insta-agents/data/videos/20270101_233406/final.mp4",
+    "caption": "Are you ready to face your storm? 🌧️\n\n#RISEAGAIN #Motivation #Resilience",
+    "caption_b": "Will you find the strength to reach the summit? ⛰\n\n#RISEAGAIN #Motivation #Resilience",
+    "first_comment": "Which path do you think Arin should take? 1 or 2? 🤔",
+    "caption_en": "Are you ready to face your storm? 🌧️",
+    "hook_options": null,
+    "post_at": "2027-01-02T17:00",
+    "published": true,
+    "gen": 2,
+    "activity": "cine",
+    "music_style": "epic",
+    "ending": "triumph",
+    "opening_type": "statement",
+    "caption_variant": "B",
+    "media_id": "6b383bdd6d019b8e66bbc6e9",
+    "published_at": "2027-01-01T23:50",
+    "stats": {
+      "views": 0,
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saves": 0,
+      "igReelsAvgWatchTime": 0,
+      "reelsSkipRate": 0
+    },
+    "score": 3.01
   }
 ]
